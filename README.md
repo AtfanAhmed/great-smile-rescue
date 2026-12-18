@@ -1,5 +1,7 @@
 # The Great Smile Rescue
 
+*This was built during the term as a course project and uploaded to GitHub at the end of the term, so the history here starts with a single upload.*
+
 A browser game that teaches kids how to look after their teeth. Kids play as the **Teeth Bite Knight** and finish 5 mini-game missions against the Sugar Bugs.
 
 It's built with **plain JavaScript and the HTML5 canvas**, with no game engine and no libraries. Every character, background and animation is drawn with code, so the game has no image files.
